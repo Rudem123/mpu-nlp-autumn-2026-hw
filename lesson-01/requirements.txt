@@ -1,0 +1,20 @@
+# Minimal direct dependencies for HW #01 (lesson-01/hw01_bert_hf.ipynb)
+# For CPU-only PyTorch installation via uv:
+#   uv pip install --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
+torch>=2.5.0
+transformers>=5.0.0
+datasets>=4.0.0
+evaluate>=0.4.3
+accelerate>=1.0.0
+scikit-learn>=1.5.0
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+psutil>=6.0.0
+tqdm>=4.66.0
+ipywidgets>=8.1.0
+jupyter>=1.1.0
+nbconvert>=7.16.0
+nbclient>=0.10.0
+ipykernel>=6.29.0
